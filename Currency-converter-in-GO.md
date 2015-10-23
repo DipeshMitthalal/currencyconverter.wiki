@@ -4,7 +4,8 @@ You can download and run the go file using command $goapp serve.
 
 Please set GOPATH and GOROOT. Either one of them is expected to have all dependecies present in src folder
 It will be hosted on localhost:8080
-Also an extra dependency apart from standard packages github.com/clbanning/mxj
+
+Also an extra dependency apart from standard packages "github.com/clbanning/mxj"
 
 This is a basic webservice. If given more time test cases can be added and can also be ported as REST API if required
 
