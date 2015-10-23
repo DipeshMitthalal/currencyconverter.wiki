@@ -1,7 +1,8 @@
 ``Welcome to the currencyconverter wiki!
 
-You can download and run the go file using command $goapp serve 
-Please set GOPATH and GOROOT. 
+You can download and run the go file using command $goapp serve.
+
+Please set GOPATH and GOROOT. Either one of them is expected to have all dependecies present in src folder
 It will be hosted on localhost:8080
 Also an extra dependency apart from standard packages github.com/clbanning/mxj
 
