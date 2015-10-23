@@ -7,6 +7,13 @@ Also an extra dependency apart from standard packages github.com/clbanning/mxj
 
 This is a basic webservice. If given more time test cases can be added and can also be ported as REST API if required
 
+App is hosted on google cloud engine http://currencyconverter-1106.appspot.com/
+URL path /convert
+parameter  
+amount (Base Amount greater than zero)
+currency (Base Currency with atleast two characters)
+
+output contains the base amount in all possible foreign currency            
 Test cases:
 
     $ curl 'http://currencyconverter-1106.appspot.com/convert?amount=0&currency=SEK1'
